@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>R-CAP | Preparação CP-CAP</title>
+<style>
+:root{font-family:Inter,system-ui,sans-serif;color-scheme:dark;--bg:#0b1220;--card:#142238;--text:#edf4ff;--muted:#a5b4ca;--accent:#39b6a5}
+:root.light{color-scheme:light;--bg:#f3f6fb;--card:#fff;--text:#142033;--muted:#63718a;--accent:#087f73}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}header{display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,calc((100% - 1050px)/2));background:var(--card);border-bottom:1px solid #71809633}.brand{font-weight:850;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}button{cursor:pointer;border:1px solid #71809655;border-radius:10px;padding:10px 14px;background:var(--card);color:var(--text)}main{max-width:1050px;margin:38px auto;padding:0 20px}.hero{padding:36px;border-radius:20px;background:var(--card);border:1px solid #71809633} .tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.5px}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}p{color:var(--muted);line-height:1.7}.primary{background:var(--accent);color:white;border:0;font-weight:700;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.item{padding:20px;border-radius:15px;background:var(--card);border:1px solid #71809633}.item h2{font-size:17px;margin:0 0 6px}.item p{font-size:13px;margin:0}.foot{text-align:center;color:var(--muted);font-size:12px;margin:30px}@media(max-width:600px){main{margin:20px auto}.hero{padding:24px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand">R-CAP<small>PREPARAÇÃO CP-CAP</small></div><button id="theme">☀️ Tema</button></header>
+<main>
+<section class="hero"><div class="tag">SUA JORNADA COMEÇA AQUI</div><h1>Preparação focada.<br>Rumo à aprovação.</h1><p>Seu ambiente pessoal de estudos para o CP-CAP. Organize a preparação, pratique questões e acompanhe sua evolução em um só lugar.</p><button class="primary" onclick="document.getElementById('areas').scrollIntoView({behavior:'smooth'})">Começar a estudar →</button></section>
+<section id="areas"><div class="grid">
+<article class="item"><h2>📚 Disciplinas</h2><p>Conteúdos organizados conforme o edital.</p></article>
+<article class="item"><h2>✍️ Banco de questões</h2><p>Exercícios para fixar o aprendizado.</p></article>
+<article class="item"><h2>⏱️ Simulados</h2><p>Treine com questões e controle de tempo.</p></article>
+<article class="item"><h2>🧠 Revisões</h2><p>Retome conteúdos e acompanhe seus erros.</p></article>
+</div></section><div class="foot">R-CAP • Ambiente pessoal de preparação • Versão inicial</div>
+</main>
+<script>
+const root=document.documentElement;const saved=localStorage.getItem('rcap-theme');if(saved==='light')root.classList.add('light');document.getElementById('theme').onclick=()=>{root.classList.toggle('light');localStorage.setItem('rcap-theme',root.classList.contains('light')?'light':'dark')};
+</script>
+</body></html>
