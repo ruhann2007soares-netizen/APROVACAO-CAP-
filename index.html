@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><meta name="description" content="Ambiente pessoal de preparação para o CP-CAP e concursos."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon.svg"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>R-CAP | Central de Preparação</title>
 <style>
 :root{font-family:Inter,system-ui,sans-serif;color-scheme:dark;--bg:#0b1220;--card:#142238;--text:#edf4ff;--muted:#a5b4ca;--accent:#39b6a5;--line:#71809633;--good:#38b879;--bad:#ef7373}
@@ -65,5 +65,8 @@ let mock=[],mi=0,manswers=[];
 function startMock(){const size=Number(document.getElementById('simSize').value);mock=[...questions].sort(()=>Math.random()-.5).slice(0,size);mi=0;manswers=[];document.getElementById('mockArea').classList.remove('hide');renderMock()}
 function renderMock(){const el=document.getElementById('mockArea');if(mi>=mock.length){const score=manswers.filter((a,i)=>a===mock[i].a).length;el.innerHTML='<h3>Resultado: '+score+'/'+mock.length+' ('+Math.round(score/mock.length*100)+'%)</h3><div class="bar"><span style="width:'+(score/mock.length*100)+'%"></span></div>'+mock.map((q,i)=>'<div class="notice"><b>Questão '+(i+1)+' • '+(manswers[i]===q.a?'Acerto':'Erro')+'</b><p>'+q.q+'</p><p>Gabarito: '+String.fromCharCode(65+q.a)+'. '+q.e+'</p></div>').join('')+'<button class="primary" onclick="startMock()">Refazer simulado</button>';return}const q=mock[mi];el.innerHTML='<div class="bar"><span style="width:'+((mi)/mock.length*100)+'%"></span></div><p class="muted">Questão '+(mi+1)+' de '+mock.length+' • '+q.s+'</p><div class="question">'+q.q+'</div><div class="answers">'+q.o.map((v,i)=>'<button data-i="'+i+'">'+String.fromCharCode(65+i)+') '+v+'</button>').join('')+'</div>';el.querySelectorAll('button').forEach(b=>b.onclick=()=>{manswers.push(Number(b.dataset.i));mi++;renderMock()})}
 document.getElementById('startMock').onclick=startMock;
+</script>
+<script>
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("./sw.js").catch(err => console.error("Falha ao registrar o modo offline:", err)); }); }
 </script>
 </body></html>
