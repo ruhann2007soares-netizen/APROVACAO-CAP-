@@ -6,21 +6,47 @@
 <meta name="theme-color" content="#101827">
 <title>R-CAP | Preparação CP-CAP</title>
 <style>
-:root{font-family:Inter,system-ui,sans-serif;color-scheme:dark;--bg:#0b1220;--card:#142238;--text:#edf4ff;--muted:#a5b4ca;--accent:#39b6a5}
-:root.light{color-scheme:light;--bg:#f3f6fb;--card:#fff;--text:#142033;--muted:#63718a;--accent:#087f73}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}header{display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,calc((100% - 1050px)/2));background:var(--card);border-bottom:1px solid #71809633}.brand{font-weight:850;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}button{cursor:pointer;border:1px solid #71809655;border-radius:10px;padding:10px 14px;background:var(--card);color:var(--text)}main{max-width:1050px;margin:38px auto;padding:0 20px}.hero{padding:36px;border-radius:20px;background:var(--card);border:1px solid #71809633} .tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.5px}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}p{color:var(--muted);line-height:1.7}.primary{background:var(--accent);color:white;border:0;font-weight:700;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.item{padding:20px;border-radius:15px;background:var(--card);border:1px solid #71809633}.item h2{font-size:17px;margin:0 0 6px}.item p{font-size:13px;margin:0}.foot{text-align:center;color:var(--muted);font-size:12px;margin:30px}@media(max-width:600px){main{margin:20px auto}.hero{padding:24px}.grid{grid-template-columns:1fr}}
+:root{font-family:Inter,system-ui,sans-serif;color-scheme:dark;--bg:#0b1220;--card:#142238;--text:#edf4ff;--muted:#a5b4ca;--accent:#39b6a5;--line:#71809633}
+:root.light{color-scheme:light;--bg:#f3f6fb;--card:#fff;--text:#142033;--muted:#63718a;--accent:#087f73;--line:#71809644}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}header{display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,calc((100% - 1050px)/2));background:var(--card);border-bottom:1px solid var(--line)}.brand{font-weight:850;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--card);color:var(--text)}main{max-width:1050px;margin:32px auto;padding:0 20px}.hero{padding:34px;border-radius:20px;background:var(--card);border:1px solid var(--line)}.tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.5px}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}h2{font-size:20px;margin:28px 0 12px}h3{font-size:16px;margin:0 0 8px}p{color:var(--muted);line-height:1.65}.primary{background:var(--accent);color:white;border:0;font-weight:700;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}.item{padding:20px;border-radius:15px;background:var(--card);border:1px solid var(--line)}.item p{font-size:13px;margin:0}.week{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.day{padding:15px;border-radius:12px;background:var(--card);border:1px solid var(--line)}.day strong{display:block;margin-bottom:5px}.day small{color:var(--muted)}.notice{border-left:3px solid var(--accent);padding:14px 16px;background:var(--card);border-radius:0 12px 12px 0}.foot{text-align:center;color:var(--muted);font-size:12px;margin:30px}a{color:var(--accent)}@media(max-width:600px){main{margin:20px auto}.hero{padding:24px}.grid,.week{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="brand">R-CAP<small>PREPARAÇÃO CP-CAP</small></div><button id="theme">☀️ Tema</button></header>
+<header><div class="brand">R-CAP<small>PREPARAÇÃO CP-CAP + CONCURSOS</small></div><button id="theme" type="button">☀️ Tema</button></header>
 <main>
-<section class="hero"><div class="tag">SUA JORNADA COMEÇA AQUI</div><h1>Preparação focada.<br>Rumo à aprovação.</h1><p>Seu ambiente pessoal de estudos para o CP-CAP. Organize a preparação, pratique questões e acompanhe sua evolução em um só lugar.</p><button class="primary" onclick="document.getElementById('areas').scrollIntoView({behavior:'smooth'})">Começar a estudar →</button></section>
-<section id="areas"><div class="grid">
-<article class="item"><h2>📚 Disciplinas</h2><p>Conteúdos organizados conforme o edital.</p></article>
-<article class="item"><h2>✍️ Banco de questões</h2><p>Exercícios para fixar o aprendizado.</p></article>
-<article class="item"><h2>⏱️ Simulados</h2><p>Treine com questões e controle de tempo.</p></article>
-<article class="item"><h2>🧠 Revisões</h2><p>Retome conteúdos e acompanhe seus erros.</p></article>
-</div></section><div class="foot">R-CAP • Ambiente pessoal de preparação • Versão inicial</div>
+<section class="hero"><div class="tag">PROJETO DE APROVAÇÃO • 2026–2031</div><h1>Preparação focada.<br>Rumo à aprovação.</h1><p>O CP-CAP é a prioridade. Nas horas vagas, vamos preparar também concursos de nível médio e técnico, aproveitando matérias em comum e acompanhando novos editais.</p><button class="primary" onclick="document.getElementById('semana').scrollIntoView({behavior:'smooth'})">Ver plano da semana ↓</button></section>
+
+<h2>📅 Primeira semana • 21 a 27/12/2026</h2>
+<section id="semana" class="week">
+<div class="day"><strong>Segunda • Português</strong><small>Interpretação, compreensão e inferência</small><p>Teoria, exemplos e questões.</p></div>
+<div class="day"><strong>Terça • Matemática</strong><small>Frações, porcentagem e regra de três</small><p>Exercícios práticos e correção.</p></div>
+<div class="day"><strong>Quarta • Química</strong><small>Estrutura atômica, tabela periódica e ligações</small><p>Revisão técnica e questões.</p></div>
+<div class="day"><strong>Quinta • Português</strong><small>Classes gramaticais, concordância e pontuação</small><p>Aplicação em questões.</p></div>
+<div class="day"><strong>Sexta • Matemática</strong><small>Equações, proporções e problemas</small><p>Lista de exercícios.</p></div>
+<div class="day"><strong>Sábado • Química</strong><small>Soluções, concentração e diluição</small><p>Problemas e revisão.</p></div>
+<div class="day"><strong>Domingo • Revisão</strong><small>Revisão geral e simulado diagnóstico</small><p>Corrigir e registrar dificuldades.</p></div>
+</section>
+
+<h2>⏱️ Rotina diária • 2 horas</h2>
+<section class="grid">
+<article class="item"><h3>40 min • Teoria</h3><p>Estudar o conteúdo do dia e registrar conceitos essenciais.</p></article>
+<article class="item"><h3>20 min • Exemplos</h3><p>Acompanhar exemplos resolvidos e entender o método.</p></article>
+<article class="item"><h3>40 min • Questões</h3><p>Resolver exercícios sem consultar o material.</p></article>
+<article class="item"><h3>20 min • Correção</h3><p>Corrigir, classificar erros e anotar o que revisar.</p></article>
+</section>
+
+<h2>🎯 Concursos complementares</h2>
+<section class="grid">
+<article class="item"><h3>Concursos de nível médio</h3><p>Carreiras administrativas, bancárias, segurança pública e órgãos federais, estaduais e municipais.</p></article>
+<article class="item"><h3>Concursos de nível técnico</h3><p>Vagas compatíveis com Técnico em Química e outras formações técnicas que você venha a possuir.</p></article>
+<article class="item"><h3>Questões e provas anteriores</h3><p>Treinos extras por banca, disciplina e cargo, sem retirar o foco do CP-CAP.</p></article>
+<article class="item"><h3>Simulados extras</h3><p>Simulados específicos quando houver edital compatível e provas disponíveis.</p></article>
+</section>
+
+<h2>🔔 Radar de editais</h2>
+<section class="notice"><strong>Monitoramento contínuo</strong><p>Prioridade para CP-CAP. Também acompanhar concursos públicos de nível médio e técnico em todo o Brasil, com atenção a oportunidades compatíveis no Ceará. Conferir sempre o edital oficial, requisitos, escolaridade, inscrições, remuneração e provas.</p><p><a href="https://concursos.marinha.mil.br/" target="_blank" rel="noopener">Concursos da Marinha</a> · <a href="https://www.gov.br/gestao/pt-br/concursonacional" target="_blank" rel="noopener">Portal de concursos federais</a></p></section>
+
+<div class="foot">R-CAP • Ambiente pessoal de preparação • Plano inicial v2</div>
 </main>
 <script>
 const root=document.documentElement;const saved=localStorage.getItem('rcap-theme');if(saved==='light')root.classList.add('light');document.getElementById('theme').onclick=()=>{root.classList.toggle('light');localStorage.setItem('rcap-theme',root.classList.contains('light')?'light':'dark')};
